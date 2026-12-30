@@ -55,8 +55,9 @@ header .in{display:flex;align-items:center;justify-content:space-between;gap:20p
 .dash ul{list-style:none;margin:0;padding:0}.dash li{display:flex;gap:14px;border-top:1px solid var(--line);padding:9px 0}.dash li span{width:66px;color:var(--soft);flex:none}.dash .need{background:#fff0dd;margin:10px -22px -22px;padding:14px 22px;border:0;font-weight:600}
 .sample{position:absolute;right:16px;bottom:12px;font-size:13px;color:#fff;margin:0}
 @media(max-width:860px){.shade{background:linear-gradient(#0a0d18e6 0,#0a0d18a0 46%,#0a0d1820 80%)}.tell{top:78px;transform:none;width:auto;right:16px}#clock{font-size:64px;margin-bottom:12px}.says{height:auto}.says h1,.says h2{font-size:28px}.says p{font-size:16px;margin:8px 0 14px;line-height:1.4}.says .btn{min-height:44px;padding:9px 14px;font-size:15px}
-.sample{top:70px;bottom:auto;width:130px;text-align:right}.dash{margin-top:34px}.dash li:nth-child(3){display:none}.stage{left:0;right:0;top:auto;bottom:0;height:min(58vh,470px);place-items:start center}.phone{width:272px;height:560px}.dash{width:calc(100% - 24px);font-size:14px}.nums b{font-size:26px}.nums div{font-size:13px}.dash .bd{padding:16px}.dash .need{margin:8px -16px -16px;padding:12px 16px}
-.card{width:212px;padding:11px 13px}#c1{left:10px;top:36px}#c2{left:auto;right:10px;top:150px}#c3{left:18px;top:270px;bottom:auto}}
+.sample{top:70px;bottom:auto;width:130px;text-align:right}.dash li:nth-child(3),#says>div:last-child .btn{display:none}.stage{left:0;right:0;top:auto;bottom:0;height:600px;place-items:start center}.phone{width:272px;height:560px}.dash{width:calc(100% - 24px);font-size:14px}.nums b{font-size:26px}.nums div{font-size:13px}.dash .bd{padding:16px}.dash .need{margin:8px -16px -16px;padding:12px 16px}
+.card{width:212px;padding:11px 13px}.tr{margin-top:6px}.call{padding-top:52px}.wave{height:64px}#c1{left:10px;top:12px}#c2{left:auto;right:10px;top:172px}#c3{left:10px;top:266px;bottom:auto}}
+@media(max-width:860px) and (max-height:620px){.dash>.top,.dash li:nth-child(2){display:none!important}.dash .bd{padding:14px 16px}.nums{margin:10px 0}}
 </style>
 <header id="hd"><div class="in"><b>DeolTechnify</b><nav aria-label="Main"><a href="#build">What I build</a><a href="#products">Products</a><a href="#work">Projects</a><a href="#reviews">Reviews</a><a class="btn" href="#contact">Contact</a></nav></div></header>
 <main>
@@ -70,7 +71,7 @@ header .in{display:flex;align-items:center;justify-content:space-between;gap:20p
 <div><h2>Then the phone rings</h2><p>An AI voice agent picks up, understands the caller and changes the booking.</p></div>
 <div><h2>You wake up to one summary</h2><p>Everything done is listed. The one thing that needs a person is marked for you.</p><a class="btn full" href="#build">See what I can build for you</a></div>
 </div></div>
-<div class="stage" aria-hidden="true">
+<div class="stage" id="stage" aria-hidden="true">
 <div class="card" id="c1"><h4>Calendar <span>Added</span></h4><div class="cal" id="cal"></div><p style="margin-top:9px"><b>Sat, 5:30 pm</b><br>Sunset tour, 6 people</p></div>
 <div class="phone" id="phone"><div class="scr"><div class="talk"><div class="hd"><i></i><div>Harbour Tours<span id="stt">Closed, opens 9:00 am</span></div></div><div class="ms" id="chat"><div class="biz"><b>Harbour Tours</b>Boat tours and private trips. Open 9 am to 6 pm.</div>
 <div class="me" data-at=".72">Hi, is the sunset tour free on Saturday? We are 6 people.</div><div class="dots" data-at="1.35" data-to="1.75"><i></i><i></i><i></i></div>
@@ -91,7 +92,7 @@ header .in{display:flex;align-items:center;justify-content:space-between;gap:20p
 .go>*{animation:in .45s both;animation-delay:calc(var(--i)*.38s)}@keyframes in{from{opacity:0;transform:translateY(8px)}}
 .bub{padding:10px 14px;border-radius:12px;background:#f3ece6;max-width:84%;margin-bottom:9px;width:fit-content}.bub.me{background:#d8ebd0;margin-left:auto}
 .offer{list-style:none;margin:26px 0;padding:0;columns:2;column-gap:32px}.offer li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line)}
-@media(max-width:900px){.caps{grid-template-columns:minmax(0,1fr)}.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button,.tabs button:last-child{width:auto;border:1px solid var(--line);border-radius:8px;font-size:16px;letter-spacing:0;padding:11px 15px}.tabs button[aria-selected=true]{background:var(--ink);color:#fff}.show{min-height:330px}}@media(max-width:480px){.offer{columns:1}}
+@media(max-width:900px){.caps{grid-template-columns:minmax(0,1fr)}.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button,.tabs button:last-child{width:auto;border:1px solid var(--line);border-radius:8px;font-size:16px;letter-spacing:0;padding:12px 15px;min-height:46px;color:#5f544d}.tabs button[aria-selected=true]{background:var(--ink);color:#fff}.show{min-height:330px}}@media(max-width:480px){.offer{columns:1}}
 </style>
 <section class="band" id="build"><div class="in"><h2>What I can build for you</h2><p class="lead">Choose a kind of work to see an example and the full list.</p>
 <div class="caps"><div class="tabs" id="tabs" role="tablist" aria-label="Kinds of work"></div><div id="panel" role="tabpanel"><div class="show" id="show"></div><ul class="offer" id="offer"></ul><div id="capwa"></div></div></div></div></section>
@@ -144,7 +145,7 @@ header .in{display:flex;align-items:center;justify-content:space-between;gap:20p
 
 <style>
 #contact{background:linear-gradient(90deg,#24140df2,#24140d8c),url(img/day.jpg) 50% 60%/cover;color:#fff}.ct{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px 72px;align-items:end}#contact .lead{color:#f3e4d8}.ct dl{margin:0;background:#fff;color:var(--ink);border-radius:14px;padding:8px 24px}.ct dl div{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;padding:13px 0;border-top:1px solid var(--line)}.ct dl div:first-child{border:0}.ct dt{width:88px;color:var(--soft)}.ct dd{margin:0;flex:1 1 170px;font-weight:600;overflow-wrap:anywhere}.ct dl button{border-color:var(--ink)}
-@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}.ct dl{padding:6px 16px}}footer{background:var(--ink);color:#e6d8ce;padding:26px max(5vw,16px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}.ct dl{padding:6px 16px}.ct dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;min-height:72px;align-content:center}.ct dt{width:auto;font-size:15px}.ct dd{grid-column:1}.ct dl button{grid-column:2;grid-row:1/3}}footer{background:var(--ink);color:#e6d8ce;padding:26px max(5vw,16px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
 </style>
 <section class="band" id="contact"><div class="in ct"><div><h2>What should be done by morning?</h2><p class="lead">Send me one sentence about the task. I will tell you whether it can be automated and what I would build.</p><div class="dark" id="ctwa" style="margin-top:26px"></div></div><dl><div><dt>Phone</dt><dd></dd><button data-show="dGVsOis5NzE1MDM2NzExNDJ8Kzk3MSA1MCAzNjcgMTE0Mg==">Show number</button></div><div><dt>Email</dt><dd></dd><button data-show="bWFpbHRvOnNhcmJ0ZWNoMTIzQGdtYWlsLmNvbXxzYXJidGVjaDEyM0BnbWFpbC5jb20=">Show email</button></div><div><dt>Freelancer</dt><dd><a href="https://www.freelancer.com/u/sarbtech123">sarbtech123</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/sarabjit-d-567211107/">Sarabjit Singh</a></dd></div></dl></div></section>
 </main>
@@ -162,19 +163,20 @@ $('cal').innerHTML=h('MTWTFSS'.split('').map(d=>`<b>${d}</b>`))+h([...Array(14)]
 $('wave').innerHTML=h([24,46,70,38,88,60,100,52,80,34,64,90,44,72,30,56,20].map((v,i)=>`<i style="--h:${v};--d:${i}"></i>`));
 const st=$('story'),say=[...$('says').children],ms=[...document.querySelectorAll('[data-at]')],TM=[-18,-18,-17.9,-17,130,420];
 const vis=(e,o,t='')=>{e.style.opacity=o;e.style.transform=t;e.style.visibility=o<.01?'hidden':'visible'};
-let want=-1,cur=0,run=false;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let want=-1,cur=0,run=false,bot=[];const meas=()=>{const y=$('says').offsetTop+$('says').parentNode.offsetTop;bot=say.map(e=>y+e.offsetHeight+18)};const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const draw=p=>{const i=Math.min(4,Math.floor(p)),f=ez((p-i-.45)/.5),m=Math.round(TM[i]+(TM[i+1]-TM[i])*f),T=(m+1440)%1440,H=Math.floor(T/60);$('clock').innerHTML=`${H%12||12}:${String(T%60).padStart(2,'0')}<small>${H<12?'am':'pm'}</small>`;
 say.forEach((e,k)=>{const d=p-k,o=k===0?1-cl((d-.42)/.14):k===5?cl((d+.42)/.14):Math.min(cl((d+.42)/.14),1-cl((d-.44)/.14));e.style.opacity=o;e.style.visibility=o<.02?'hidden':'visible';e.style.transform=`translateY(${still?0:(d<0?1:-1)*(1-o)*18}px)`});
 const mb=innerWidth<=860,day=ez((p-3.9)/1);$('dayimg').style.opacity=day;const z=`scale(${1.02+p*.022})`;$('nightimg').style.transform=$('dayimg').style.transform=z;$('shade').style.opacity=1-day*.12;
 ms.forEach(e=>{e.hidden=!(p>=+e.dataset.at&&p<+(e.dataset.to||99))});$('paid').textContent=p>2.95?'Paid':'$300';
 const full='Hi, is the sunset tour free on Saturday? We are 6 people.';$('inp').textContent=p<.72?full.slice(0,Math.round(8+cl(p/.66)*(full.length-8))):'Message';$('inp').classList.toggle('t',p<.72);$('inp').style.color=p<.72?'':'#6f7a76';$('stt').textContent=p<1.3?'Closed, opens 9:00 am':'AI assistant, replies now';$('chat').scrollTop=9999;
+if(mb){const a=bot[i],b=bot[i+1],k=ez((p-i-.42)/.16);$('stage').style.top=a+(b-a)*k+'px'}else $('stage').style.top='';
 const en=1,out=ez((p-4.4)/.4),side=(ez((p-2.45)/.4)-ez((p-3.45)/.4));
-vis($('phone'),mb?en*(1-out):cl(.0+en)*(1-out),`translateY(${mb?(1-ez((p-.42)/.25))*56-out*60:-out*60}px) perspective(1400px) rotateY(${mb?0:-14+side*8}deg) rotateX(${mb?0:3}deg)`);
+vis($('phone'),mb?en*(1-out):cl(.0+en)*(1-out),`translateY(${-out*60}px) perspective(1400px) rotateY(${mb?0:-14+side*8}deg) rotateX(${mb?0:3}deg)`);
 [['c1',2.42],['c2',2.54],['c3',2.66]].forEach(([c,a])=>{const o=ez((p-a)/.22)*(1-ez((p-3.42)/.2));vis($(c),o,`translateY(${(1-o)*26}px)`)});
 vis($('call'),ez((p-3.5)/.16));vis($('dash'),ez((p-4.55)/.3),`translateY(${(1-ez((p-4.55)/.3))*70}px)`)};
 const tgt=()=>{const r=st.getBoundingClientRect(),q=cl(-r.top/(r.height-innerHeight));$('hd').classList.toggle('day',r.bottom<70);return q*5.25>5?5:q*5.25};
 const tick=()=>{const t=tgt(),d=t-cur;cur=still||Math.abs(d)<.002?t:cur+d*.16;if(cur!==want){want=cur;draw(cur)}if(cur!==t)requestAnimationFrame(tick);else run=false};
-const kick=()=>{if(!run){run=true;requestAnimationFrame(tick)}};addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{want=-1;kick()});cur=tgt();draw(cur);
+const kick=()=>{if(!run){run=true;requestAnimationFrame(tick)}};addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{meas();want=-1;kick()});meas();document.fonts?.ready.then(()=>{meas();want=-1;kick()});cur=tgt();draw(cur);
 
 /* example screens */
 const top3='<div class="top" style="display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line)"><i class="dot3"></i><i class="dot3"></i><i class="dot3"></i></div>',go=a=>h(a.map((x,i)=>x.replace(/^<(\w+)/,`<$1 style="--i:${i}"`)));
