@@ -1,0 +1,18 @@
+# DeolTechnify
+
+> Websites, AI agents and automations by Sarabjit Singh, a Python and AI engineer based in Dubai who works remotely with clients worldwide.
+
+## Services
+
+- [AI phone receptionist](https://deoltechnify.com/ai-phone-receptionist): An AI receptionist answers your calls day and night, asks the right questions, books the appointment and sends you a summary. See how it works and call a live demo.
+- [WhatsApp AI assistant](https://deoltechnify.com/whatsapp-ai-assistant): An AI assistant for WhatsApp, your website, Messenger or Slack that answers from your own documents, takes bookings and hands over to a person when needed.
+- [Zapier, Make and n8n automation](https://deoltechnify.com/zapier-make-n8n-automation): Business automations built in Zapier, Make or n8n, with custom Python when a connector is missing. Which tool fits, real examples and what to prepare.
+- [Invoice and PDF automation](https://deoltechnify.com/invoice-pdf-automation): AI reads invoices, orders and forms from PDF, checks the totals and sends clean data to QuickBooks, Xero, Excel or your own system, with your approval.
+- [Website development](https://deoltechnify.com/website-development): Company websites, landing pages, booking sites, and Shopify or WooCommerce stores that work well on a phone and send every enquiry into your systems.
+
+## About
+
+- [Sarabjit Singh](https://deoltechnify.com/about): experience, tools and track record
+- [Home](https://deoltechnify.com/): examples, products, projects, integrations and client reviews
+
+Contact: use the buttons at https://deoltechnify.com/#contact
